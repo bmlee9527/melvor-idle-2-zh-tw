@@ -68570,11 +68570,32 @@ msgid "Jadestone Golem"
 msgid_plural "Jadestone Golems"
 msgstr[0] "翡翠石魔像"
 
-msgid "Ivory Athenaeum Hoods"
-msgstr "象牙藏書院頭盔"
+msgid "Tracker's Band I"
+msgstr "追蹤者臂環 I"
 
-msgid "Silt Mass Robes"
-msgstr "粉砂團塊長袍"
+msgid "Tracker's Band II"
+msgstr "追蹤者臂環 II"
+
+msgid "Tracker's Band III"
+msgstr "追蹤者臂環 III"
+
+msgid "Tracker's Band IV"
+msgstr "追蹤者臂環 IV"
+
+msgid "Tracker's Band V"
+msgstr "追蹤者臂環 V"
+
+msgid "Blacksmith's Tongs"
+msgstr "鐵匠鉗"
+
+msgid "Hunting Tools"
+msgstr "狩獵工具"
+
+msgid "[Player Name]"
+msgstr "[Player Name]……"
+
+msgid "The occasional pained grunt, or worse, the pained gurgles of someone who was struck somewhere lethal, dampen your mood. You knew people would fall today. You can only imagine how the people on the hillside are faring. Just as your mind starts to lose focus, thinking about those you'd lose, you see a burning light at the end of your axe. As you pull it back, you realize you're through! You give a cheer that turns into a battlecry, and your group follows suit. A few more axe strikes and enough holes are opened to let Azamire's troops push through the gate.\n\nThe fort grounds are... hellish. Most of the ent guardians already crawl on the ground, crying out with groaning wails as they burn, with nearly every structure already completely engulfed in flames. You wonder for a moment if there's even a point of being inside until a massive blue Golbin covered in singed fabric cries out as he locks eyes with you. The rest of the fort's surviving defenders stand in the middle of the blazing stronghold with the Ringleader, smashing weapons against their shields, waiting for orders. "
+msgstr "偶爾傳來的痛苦悶哼，或更糟的——某人被擊中要害時發出的咯咯聲，讓你的心情愈發沉重。你早知道今天會有人倒下，也只能想像山坡上的人們情況如何。正當你的思緒開始渙散，想著那些你將失去的人時，你看見斧頭盡頭透出一道燃燒的光芒。當你將斧頭抽回，你發現自己砍穿了！你發出一聲歡呼，隨即化為戰吼，你的隊伍也跟著齊聲吶喊。再砍幾斧，打開的缺口已足以讓阿扎米爾的部隊衝過大門。\n\n要塞內部宛如……地獄。大多數樹人守衛早已在地上爬行，燃燒中發出呻吟般的哀號，幾乎每座建築都已被烈焰完全吞噬。你一時懷疑進來是否還有意義，直到一隻披著燒焦布料的巨大藍色 哥布林 與你四目相對，發出怒吼。要塞其餘倖存的守軍與首領一同站在熊熊燃燒的據點中央，用武器敲擊著盾牌，等待命令。 "
 
 msgid "Abyssal Fragments"
 msgstr "深淵碎片"
@@ -68845,3 +68866,225 @@ msgstr "鮮血長袍"
 
 msgid "Drowned Robes"
 msgstr "沉淪長袍"
+
+msgid "Dropped by the Bog Bloomer"
+msgstr "由沼澤綻花掉落"
+
+msgid "Found inside the Hobgolbin Chest"
+msgstr "可從大哥布林寶箱中開出"
+
+msgid "Found inside the Harvest Farm Chest"
+msgstr "可從豐收農場寶箱中開出"
+
+msgid "Hitting a weakspot deals (0.1 * Max Tree HP + 3) damage"
+msgstr "命中弱點造成 (0.1 * 樹木最大生命值 + 3) 傷害"
+
+msgid "Alphabetical"
+msgstr "依字母順序"
+
+msgid "Shop Category Order"
+msgstr "商店分類排序"
+
+msgid "Order skill categories in the Shop by the default skill order, or alphabetically"
+msgstr "商店中的技能分類依預設技能順序或字母順序排列"
+
+msgid "Show Star Minimaps"
+msgstr "顯示星座小地圖"
+
+msgid "Tree Max HP (%)"
+msgstr "樹木最大生命值（%）"
+
+msgid "Tree Max HP (Flat)"
+msgstr "樹木最大生命值（固定值）"
+
+msgid "Adjustment to the Tree's Max HP"
+msgstr "樹木最大生命值的調整值"
+
+msgid "Fighting against Slayer Tasks using [color=#FFD16D]{StyleName}[/color] Combat Style"
+msgstr "以[color=#FFD16D]{StyleName}[/color]戰鬥風格對抗獵殺任務"
+
+msgid "[color=#FFD16D]Cmd + A[/color]\n[color=#E9DFC1]Select all Items in Tab[/color]"
+msgstr "[color=#FFD16D]Cmd + A[/color]\n[color=#E9DFC1]選取分頁中所有物品[/color]"
+
+msgid "[color=#FFD16D]Cmd + Left Click[/color]\n[color=#E9DFC1]Select additional Item[/color]"
+msgstr "[color=#FFD16D]Cmd + 左鍵[/color]\n[color=#E9DFC1]額外選取物品[/color]"
+
+msgid "Tab 1"
+msgstr "分頁 1"
+
+msgid "Tab 2"
+msgstr "分頁 2"
+
+msgid "Tab 3"
+msgstr "分頁 3"
+
+msgid "Tab 4"
+msgstr "分頁 4"
+
+msgid "Tab 5"
+msgstr "分頁 5"
+
+msgid "Tab 6"
+msgstr "分頁 6"
+
+msgid "Tab 7"
+msgstr "分頁 7"
+
+msgid "Tab 8"
+msgstr "分頁 8"
+
+msgid "Tab 9"
+msgstr "分頁 9"
+
+msgid "Tab 10"
+msgstr "分頁 10"
+
+msgid "Tab 11"
+msgstr "分頁 11"
+
+msgid "Tab 12"
+msgstr "分頁 12"
+
+msgid "Tab 13"
+msgstr "分頁 13"
+
+msgid "Tab 14"
+msgstr "分頁 14"
+
+msgid "Tab 15"
+msgstr "分頁 15"
+
+msgid "Tab 16"
+msgstr "分頁 16"
+
+msgid "Tab 17"
+msgstr "分頁 17"
+
+msgid "Tab 18"
+msgstr "分頁 18"
+
+msgid "Tab 19"
+msgstr "分頁 19"
+
+msgid "Tab 20"
+msgstr "分頁 20"
+
+msgid "Tab 21"
+msgstr "分頁 21"
+
+msgid "Tab 22"
+msgstr "分頁 22"
+
+msgid "Tab 23"
+msgstr "分頁 23"
+
+msgid "Tab 24"
+msgstr "分頁 24"
+
+msgid "Tab 25"
+msgstr "分頁 25"
+
+msgid "Tab 26"
+msgstr "分頁 26"
+
+msgid "Tab 27"
+msgstr "分頁 27"
+
+msgid "Tab 28"
+msgstr "分頁 28"
+
+msgid "Tab 29"
+msgstr "分頁 29"
+
+msgid "Tab 30"
+msgstr "分頁 30"
+
+msgid "Tab 31"
+msgstr "分頁 31"
+
+msgid "Tab 32"
+msgstr "分頁 32"
+
+msgid "Tab 33"
+msgstr "分頁 33"
+
+msgid "Tab 34"
+msgstr "分頁 34"
+
+msgid "Tab 35"
+msgstr "分頁 35"
+
+msgid "Tab 36"
+msgstr "分頁 36"
+
+msgid "Tab 37"
+msgstr "分頁 37"
+
+msgid "Tab 38"
+msgstr "分頁 38"
+
+msgid "Tab 39"
+msgstr "分頁 39"
+
+msgid "Tab 40"
+msgstr "分頁 40"
+
+msgid "Tab 41"
+msgstr "分頁 41"
+
+msgid "Tab 42"
+msgstr "分頁 42"
+
+msgid "Tab 43"
+msgstr "分頁 43"
+
+msgid "Tab 44"
+msgstr "分頁 44"
+
+msgid "Tab 45"
+msgstr "分頁 45"
+
+msgid "Tab 46"
+msgstr "分頁 46"
+
+msgid "Tab 47"
+msgstr "分頁 47"
+
+msgid "Tab 48"
+msgstr "分頁 48"
+
+msgid "Tab 49"
+msgstr "分頁 49"
+
+msgid "Tab 50"
+msgstr "分頁 50"
+
+msgid "Tab 51"
+msgstr "分頁 51"
+
+msgid "Tab 52"
+msgstr "分頁 52"
+
+msgid "Tab 53"
+msgstr "分頁 53"
+
+msgid "Tab 54"
+msgstr "分頁 54"
+
+msgid "Tab 55"
+msgstr "分頁 55"
+
+msgid "Tab 56"
+msgstr "分頁 56"
+
+msgid "Tab 57"
+msgstr "分頁 57"
+
+msgid "Tab 58"
+msgstr "分頁 58"
+
+msgid "Tab 59"
+msgstr "分頁 59"
+
+msgid "Tab 60"
+msgstr "分頁 60"

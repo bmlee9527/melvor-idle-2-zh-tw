@@ -47,6 +47,7 @@ var _unit_re := RegEx.new()
 var _latin_re := RegEx.new()
 var _word_re := RegEx.new()
 var _run_re := RegEx.new()
+var _name_re := RegEx.new()
 var _tag_re := RegEx.new()
 var _cjk_re := RegEx.new()
 var _ph_re := RegEx.new()
@@ -63,6 +64,7 @@ func _ready() -> void:
 	_latin_re.compile("[A-Za-z]{3,}")
 	_word_re.compile("[A-Za-z]{3,}")
 	_run_re.compile("[A-Za-z][A-Za-z']*(?: [A-Za-z][A-Za-z']*)*")
+	_name_re.compile("[A-Za-z][A-Za-z']*(?: [A-Za-z0-9][A-Za-z0-9'-]*)*")
 	_tag_re.compile("\\[img[^\\]]*\\][^\\[]*\\[/img\\]|\\[[^\\]]*\\]")
 	_cjk_re.compile("[\\x{4e00}-\\x{9fff}]")
 	_ph_re.compile("\\{[^{}]+\\}")
@@ -353,12 +355,21 @@ func _replace_runs(s: String) -> String:
 
 
 func _replace_runs_plain(s: String) -> String:
+	# 名稱可能帶數字或連字號（「Herblore Potion P1-A」）：先試整段，沒有翻譯就從尾端逐字縮短
 	var out := s
-	for m in _run_re.search_all(s):
-		var w := m.get_string()
-		var t := _tr(w)
-		if t != w:
-			out = out.replace(w, t)
+	for m in _name_re.search_all(s):
+		var words := m.get_string().split(" ")
+		var i := 0
+		while i < words.size():
+			var j := words.size()
+			while j > i:
+				var w := " ".join(words.slice(i, j))
+				var t := _tr(w)
+				if t != w:
+					out = out.replace(w, t)
+					break
+				j -= 1
+			i = maxi(j, i + 1)
 	return out
 
 
